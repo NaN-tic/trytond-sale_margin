@@ -61,3 +61,15 @@ msgstr "%"
 msgctxt "view:sale.sale:"
 msgid "%"
 msgstr "%"
+
+msgctxt "field:sale.configuration.sale_method,sale_margin_method:"
+msgid "Sale Margin Method"
+msgstr "Mètode de càlcul del marge de venda"
+
+msgctxt "selection:sale.configuration.sale_method,sale_margin_method:"
+msgid "Cost Price"
+msgstr "Preu de cost"
+
+msgctxt "selection:sale.configuration.sale_method,sale_margin_method:"
+msgid "Unit Price"
+msgstr "Preu unitari"
